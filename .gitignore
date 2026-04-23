@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+faiss_index/
+*.faiss
+*.pkl
+documents.json
+frontend/node_modules/
+frontend/dist/
